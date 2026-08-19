@@ -5,6 +5,9 @@ on:
   push:
     branches:
       - build/arex-navigation-apk
+  pull_request:
+    branches:
+      - main
 
 jobs:
   build:
